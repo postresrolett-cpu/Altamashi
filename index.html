@@ -1,1 +1,152 @@
-<h1>¡hola!</h1>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Productos | Altamashi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        header {
+            background-color: #ffffff;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        header h1 {
+            color: #2c3e50;
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+        header p {
+            color: #777;
+            font-size: 14px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 0 15px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background-color: #eee;
+        }
+        .card-body {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+        .card-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+        .card-price {
+            font-size: 16px;
+            color: #27ae60;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+        .card-desc {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+        .btn-whatsapp {
+            background-color: #25d366;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .btn-whatsapp:hover {
+            background-color: #20ba5a;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #aaa;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Altamashi - Catálogo</h1>
+        <p>Elige tu producto favorito y pídelo directamente al instante</p>
+    </header>
+
+    <div class="container">
+        <!-- Producto 1 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500&q=80" alt="Producto 1">
+            <div class="card-body">
+                <div class="card-title">Cinto / Accesorio Exclusivo</div>
+                <div class="card-price">$45.000</div>
+                <div class="card-desc">Diseño único y elegante ideal para complementar tu estilo en cualquier ocasión.</div>
+                <a href="https://wa.me/?text=Hola,%20estoy%20interesado%20en%20el%20producto:%20Cinto%20/%20Accesorio%20Exclusivo" class="btn-whatsapp" target="_blank">Pedir por WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Producto 2 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500&q=80" alt="Producto 2">
+            <div class="card-body">
+                <div class="card-title">Bolso Trenzado Urbano</div>
+                <div class="card-price">$89.000</div>
+                <div class="card-desc">Confección artesanal de alta calidad, cómodo, amplio y perfecto para el día a día.</div>
+                <a href="https://wa.me/?text=Hola,%20estoy%20interesado%20en%20el%20producto:%20Bolso%20Trenzado%20Urbano" class="btn-whatsapp" target="_blank">Pedir por WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Producto 3 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500&q=80" alt="Producto 3">
+            <div class="card-body">
+                <div class="card-title">Postre Artesanal Especial</div>
+                <div class="card-price">$25.000</div>
+                <div class="card-desc">Deliciosa preparación con ingredientes finos, textura suave y sabor inigualable.</div>
+                <a href="https://wa.me/?text=Hola,%20estoy%20interesado%20en%20el%20producto:%20Postre%20Artesanal%20Especial" class="btn-whatsapp" target="_blank">Pedir por WhatsApp</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Altamashi. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
